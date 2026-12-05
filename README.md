@@ -5,37 +5,114 @@ https://qiita.com/Haru_K0720
 
 ## 技術別に探す
 
-[配列・文字列](#配列文字列) · [Map・Set](#mapset) · [ソート・二分探索](#ソート二分探索) · [グラフ探索](#グラフ探索) · [DP・累積和](#dp累積和)
+記事名はQiitaの原題です。コード名から探すときは、このページ内で `constructor()` や `matchAll()` などを検索できます。
 
-### 配列・文字列
+[クラス・オブジェクト](#クラスオブジェクト) · [配列・反復](#配列反復) · [文字列・正規表現](#文字列正規表現) · [Map・Set](#mapset) · [スタック・キュー・ヒープ・ハッシュ](#スタックキューヒープハッシュ) · [ソート・二分探索](#ソート二分探索) · [グラフ・探索・全探索](#グラフ探索全探索) · [DP・累積和・区間処理](#dp累積和区間処理) · [数値・ビット演算](#数値ビット演算) · [入出力・日付・表示](#入出力日付表示) · [全記事](#記事一覧)
 
+### クラス・オブジェクト
+
+`class` · `new` · `constructor()` · `extends` · `super()` · `static` · `this`
+
+- [クラスって何？（構造体の作成）](Qiita/What%20Is%20a%20Class%3F%20%28Creating%20Structures%29.md)
+- [コンストラクタ](Qiita/constructor%28%29.md)
+- [クラスの継承 (追記：ブラケット記法)](Qiita/class-extends-super%28%29-Bracket-Notation.md)
+- [静的メンバ](Qiita/class-static.md)
+- [構造体の更新 💡カプセル化 ＋ #プライベートフィールド](Qiita/Class-Private-Fields-changeName%28%29.md)
+- [構造体の整列 　 (mapで宣言＆配列生成） ＋💡おまけ：インスタンスメソッド](Qiita/class-map-array-Instance%20Methods.md)
+- [オブジェクト と 配列・順番の保証、for…in（経理）](Qiita/for%E2%80%A6in-Object.entries%28%29-Key-Order.md)
+
+### 配列・反復
+
+`Array.from()` · `map()` · `filter()` · `reduce()` · `every()` · `splice()` · `slice()`
+
+- [Array.from() でループ不要！ (A, B) をN回出力するスマートな方法](Qiita/Array-from%28%29.md)
+- [平均以上の数を列挙　reduce()とfilter()](Qiita/reduce-filter.md)
 - [五目並べ(横) .every()メソッド](Qiita/every%28%29-Gomoku.md)
+- [指定の位置への要素の追加 ： splice()](Qiita/splice%28%29-slice%28%29-toSpliced%28%29.md)
+- [なぜsort()で全部変わる？参照・アドレス・コピーをまとめて理解！](Qiita/reference-address-copy.md)
+- [今風のJavaScriptコードを理解したい！：イテレータ、メソッドチェーン、アロー関数、そして新しい書き方](Qiita/iter.md)
+
+### 文字列・正規表現
+
+`includes()` · `RegExp` · `matchAll()` · `replace()` · `padStart()` · `padEnd()`
+
+- [includes()で文字列検索をスッキリ解決！](Qiita/includes%28%29-String-Search.md)
 - [文字列の抽出　RegExp・matchAll](Qiita/RegExp-matchAll.md)
 - [変数を正規表現に組み込みたい場合・先読みアサーション （ new RegExp() ・ ?= ）](Qiita/new%20RegExp%28%29-Lookahead.md)
+- [実験データの表記の訂正 0と.の大暴走を止めろ！](Qiita/replace%28%29-split%28%29-Decimal-Normalization.md)
+- [padStart() でゼロ埋めをスマートに！](Qiita/padStart%28%29.md)
+- [【条件判定 3】過剰コンプライアンス　padEnd()](Qiita/padEnd%28%29-String-Masking.md)
 
 ### Map・Set
 
+`Map.get()` · `Map.keys()` · `Map.delete()` · `Map.clear()` · `Set`
+
 - [📌 Set と Map の違いまとめ (JavaScript)  　初心者なりにまとめてみた！](Qiita/Set%26Map.md)
+- [辞書検索をスマート化する　Map.get() ?? -1](Qiita/Map.get%28%29%20%3F%3F%20-1.md)
 - [単語のカウントFINAL問題　Map.keys()でシンプルに！](Qiita/Map.keys%28%29-Word-Count.md)
 - [連想配列(query) 　delete(),  clear()](Qiita/Map.delete%28%29-Map.clear%28%29.md)
+- [2つの入力値を工夫して Map() のキーに？！　（銀行, find()）](Qiita/Map-Composite-Key-find%28%29.md)
+
+### スタック・キュー・ヒープ・ハッシュ
+
+`push()` · `pop()` · `shift()` · `MinHeap` · `hash`
+
+- [括弧列](Qiita/Stack-push%28%29-pop%28%29-Brackets.md)
+- [逆ポーランド記法](Qiita/Stack-pop%28%29-Reverse-Polish-Notation.md)
+- [「ある数でつくられた数列」を解くために：part5　💡ヒープ (JSのクラスで再現/解説)](Qiita/MinHeap-_bubbleUp%28%29-_bubbleDown%28%29.md)
+- [ハッシュテーブル(チェイン法)](Qiita/HashTable-Chaining-H%28%29.md)
+- [ハッシュテーブル(オープンアドレス法)](Qiita/HashTable-Open-Addressing-H%28%29.md)
 
 ### ソート・二分探索
 
+`bubble_sort()` · `selection_sort()` · `insertion_sort()` · `lowerBound()`
+
 - [💡バブルソート](Qiita/bubble_sort%28%29.md)
+- [💡選択ソート](Qiita/selection_sort%28%29.md)
 - [💡挿入ソート](Qiita/insertion_sort%28%29.md)
 - [アイドルグループ　>>1（ビットシフト）](Qiita/Binary-Search-lowerBound%28%29-splice%28%29.md)
+- [文字列の出現回数をentries()とlocaleCompare()でスッキリ解決！](Qiita/entries%28%29-localeCompare%28%29.md)
 
-### グラフ探索
+### グラフ・探索・全探索
+
+`DFS` · `BFS` · `隣接リスト` · `順列` · `ビットマスク`
 
 - [グラフの s,t パス　💡DFS](Qiita/DFS-dfs%28%29-path.md)
 - [💡幅優先探索（BFS） (paiza:陣取りの結末)](Qiita/BFS-queue.shift%28%29-grid.md)
 - [重みあり有向グラフの隣接行列と隣接リスト](Qiita/Weighted-Graph-Adjacency-Matrix-List.md)
+- [【全探索 4】ストラックアウト　順列](Qiita/Permutations-permute%28%29.md)
+- [💡bit全探索　（【全探索 2】コップの水 ）](Qiita/Bitmask-Exhaustive-Search.md)
 
-### DP・累積和
+### DP・累積和・区間処理
 
+`部分和` · `最長増加部分列` · `累積和` · `imos` · `しゃくとり法`
+
+- [図(木構造)で理解する！「階段の上り方 1 」](Qiita/Staircase-DP.md)
 - [部分和問題 2 💡](Qiita/Subset-Sum-dp-descending.md)
+- [最長部分増加列](Qiita/Longest-Increasing-Subsequence-dp.md)
 - [高速解法！累積和で「区間和」が一瞬に！？](Qiita/Prefix-Sum-rangeSum%28%29.md)
 - [二次元累積和](Qiita/2D-Prefix-Sum-prefixSum%28%29.md)
+- [💡imos法（区間への足し算）](Qiita/Imos-Difference-Array.md)
+- [💡しゃくとり法（最短の区間）](Qiita/Sliding-Window-Min-Length.md)
+
+### 数値・ビット演算
+
+`BigInt()` · `XOR` · `基数変換` · `gcd()` · `繰り返し二乗法`
+
+- [JavaScriptで超巨大数を扱う！　Number()で桁落ち？ BigInt()も罠？](Qiita/BigInt%28%29.md)
+- [排他的論理和( XOR )の基本 ^](Qiita/XOR.md)
+- [10 進数から M 進数に変換](Qiita/Convert%20from%20base%2010%20to%20base%20M.md)
+- [ユークリッドの互除法 と 再帰 (最大公約数)](Qiita/Euclidean-Algorithm-gcd%28%29.md)
+- [💡繰り返し二乗法 (べき乗の計算)](Qiita/Binary-Exponentiation-BigInt.md)
+
+### 入出力・日付・表示
+
+`fs.readFileSync()` · `process.stdout.write()` · `Date` · `toFixed()`
+
+- [fs.readFileSync() + Math.max()　標準入力と最大値の求め方を学んだ！](Qiita/fs.readFileSync%28%29-Math.max%28%29.md)
+- [process.stdout.write() vs repeat() 最適解はどっち？](Qiita/process-stdout-write%28%29-repeat%28%29.md)
+- [曜日判定 Date](Qiita/date.md)
+- [toFixed(3) で小数フォーマットを爆速攻略！](Qiita/toFixed%28%29-Math-round%28%29.md)
 
 ## 記事一覧
 
